@@ -1,16 +1,29 @@
 ## Hi there 👋
+  I'm Dhanashree
 
-<!--
-**dhanashreerayate1606-stack/dhanashreerayate1606-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+🎓 2nd-year Computer Engineering student  
+💻 Passionate about technology, problem-solving, and creative innovation  
+🚀 Building projects with real-world impact and collaborative teamwork  
 
-Here are some ideas to get you started:
+## Skills
+- Programming: C, C++, Python
+- Software Development: Git, VS Code, Figma  
+- Interests: Web development, AI, sustainable tech solutions  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **AGROSENSE** – Precision agriculture project  
+- **Annadata Connect** – Farmer–consumer platform  
+- Web & mini-projects exploring AI and modern development tools  
+
+## Highlights
+- 🌟 National-level karate player 🥋  
+- 🚀 Leading student tech projects with global relevance  
+- 🌱 Exploring AI and IoT for sustainability  
+
+## Fun Fact
+I enjoy late-night coding sessions almost as much as a good cup of chai ☕✨  
+
+
+## Connect
+[LinkedIn](www.linkedin.com/in/dhanashree-rayate-b27743323)
